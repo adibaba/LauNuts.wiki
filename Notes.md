@@ -1,0 +1,9 @@
+- [LauNuts documentation](https://github.com/adibaba/LauNuts/tree/master/docs)
+- Related approaches:
+  - https://www.geonames.org/
+  - https://gadm.org/
+  - http://linkedgeodata.org/
+- Some previous notes can be found in the [Project OPAL wiki](https://github.com/projekt-opal/LauNuts/wiki)
+- LauNuts could be helpful for:
+  - Everything on the [[Usage]] wiki page
+  - Disambiguation (using the hierarchy)
