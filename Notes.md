@@ -3,7 +3,14 @@
   - https://www.geonames.org/
   - https://gadm.org/
   - http://linkedgeodata.org/
-- Some previous notes can be found in the [Project OPAL wiki](https://github.com/projekt-opal/LauNuts/wiki)
+  - https://en.wikipedia.org/wiki/Geocode
+  - https://en.wikipedia.org/wiki/ISO_3166
+  - https://en.wikipedia.org/wiki/List_of_FIPS_region_codes
+  - http://nuts.geovocab.org/ (last updated 2011)
 - LauNuts could be helpful for:
   - Everything on the [[Usage]] wiki page
-  - Disambiguation (using the hierarchy)
+  - Disambiguation (using the hierarchy, e.g. cities of Frankfurt Oder and Frankfurt Main)
+  - Compare european regions, e.g. the health sector
+  - Extending Wikidata/DBpedia: opportuniy for other reserchers to be aware and make use of data
+- Some previous notes can be found in the [Project OPAL wiki](https://github.com/projekt-opal/LauNuts/wiki)
+- Data file links in [spreadsheet](https://docs.google.com/spreadsheets/d/1pogaCzNi-Vusb8jEW1C5T3AeTmR3jqXWJoJBPlTjFOQ/edit?usp=sharing)
