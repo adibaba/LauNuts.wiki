@@ -10,7 +10,8 @@
 - LauNuts could be helpful for:
   - Everything on the [[Usage]] wiki page
   - Disambiguation (using the hierarchy, e.g. cities of Frankfurt Oder and Frankfurt Main)
-  - Compare european regions, e.g. the health sector
+  - Compare european regions, e.g. the health sector. Especially interesting for scientific works or statistical analysis related to
+population per area, e.g. deseases in areas.
   - Extending Wikidata/DBpedia: opportuniy for other reserchers to be aware and make use of data
 - Some previous notes can be found in the [Project OPAL wiki](https://github.com/projekt-opal/LauNuts/wiki)
 - Data file links in [spreadsheet](https://docs.google.com/spreadsheets/d/1pogaCzNi-Vusb8jEW1C5T3AeTmR3jqXWJoJBPlTjFOQ/edit?usp=sharing)
