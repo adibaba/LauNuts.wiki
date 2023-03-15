@@ -7,6 +7,7 @@
   - https://en.wikipedia.org/wiki/ISO_3166
   - https://en.wikipedia.org/wiki/List_of_FIPS_region_codes
   - http://nuts.geovocab.org/ (last updated 2011)
+  - https://en.wikipedia.org/wiki/Community_Identification_Number
 - LauNuts could be helpful for:
   - Everything on the [[Usage]] wiki page
   - Disambiguation (using the hierarchy, e.g. cities of Frankfurt Oder and Frankfurt Main)
